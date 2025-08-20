@@ -1,0 +1,22 @@
+From: "Bank Support" <support@secure-bank.com>
+To: you@example.com
+Subject: Security Alert - Verify Your Account
+Date: Fri, 18 Jul 2025 09:00:00 +0800
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="BOUNDARY"
+
+--BOUNDARY
+Content-Type: text/plain; charset="utf-8"
+
+Dear user, your account may be suspended. Verify here:
+http://secure-login-bankverify.com/update-info
+
+--BOUNDARY
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear user,</p>
+<p>Your account may be suspended. <b><a href="http://secure-login-bankverify.com/update-info">Verify here</a></b>.</p>
+</body></html>
+
+--BOUNDARY--
